@@ -1,0 +1,14 @@
+Model,Panel,Missingness,Numerical features,Categorical features,OOF Macro-F1,Change vs full baseline
+Dummy Classifier,Full,Ordinary imputation,16,2,0.24094065176625615,
+LDA,Compact,Ordinary imputation,3,2,0.6484437738144679,-0.07107948602208225
+LDA,Extended,Ordinary imputation,4,2,0.6978239837090392,-0.02169927612751099
+LDA,Full,Ordinary imputation,16,2,0.7195232598365502,0.0
+LDA,Full,With indicators,16,2,0.7242426687373916,0.0047194089008414375
+Linear SVM,Compact,Ordinary imputation,3,2,0.5689287070581593,-0.11436048775067453
+Linear SVM,Extended,Ordinary imputation,4,2,0.6153100629342232,-0.06797913187461069
+Linear SVM,Full,Ordinary imputation,16,2,0.6832891948088339,0.0
+Linear SVM,Full,With indicators,16,2,0.691690312463427,0.008401117654593171
+Logistic Regression,Compact,Ordinary imputation,3,2,0.6686671458344117,-0.0735512695654712
+Logistic Regression,Extended,Ordinary imputation,4,2,0.7158867243166672,-0.026331691083215647
+Logistic Regression,Full,Ordinary imputation,16,2,0.7422184153998829,0.0
+Logistic Regression,Full,With indicators,16,2,0.746913911757412,0.004695496357529083
